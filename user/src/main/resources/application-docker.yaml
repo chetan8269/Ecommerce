@@ -1,0 +1,56 @@
+spring:
+  application:
+    name: user-service
+  config:
+    import: configserver:http://config-server:8888
+
+#  mongodb:
+#    uri: mongodb://localhost:27017/userdb
+#  profiles:
+#    active: dev
+#
+#management:
+#  endpoints:
+#    web:
+#      exposure:
+#        include: refresh
+
+
+#  datasource:
+#    url: jdbc:postgresql://localhost:5432/userdb
+#    username: chetan
+#    password: 12345
+#  jpa:
+#    database: POSTGRESQL
+#    show-sql: true
+#    hibernate:
+#      ddl-auto: update
+#    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+#  h2:
+#    console:
+#      enabled: true
+#    datasource:
+#      url: jdbc:h2:mem:test
+#    jpa:
+#      show-sql: true
+#      hibernate:
+#        ddl-auto: create
+
+
+logging:
+  level:
+    root: INFO
+#    com.ecom.user: INFO                For specific package
+  file:
+    name: logs/${spring.application.name}.log
+  logback:
+    rollingpolicy:
+      max-file-size: 5MB
+      max-history: 7
+
+
+
+
+#server:
+#  port: 8082

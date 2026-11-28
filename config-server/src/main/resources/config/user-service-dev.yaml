@@ -1,0 +1,23 @@
+#spring:
+# mongodb:
+#    uri: mongodb://localhost:27017/userdb-dev
+#
+#profile:
+#    check: ${PROFILE_CHECK}
+#
+#logging:
+#  level:
+#    org.mongodb.driver: DEBUG
+#    org.springframework.data.mongodb: DEBUG
+#
+#server:
+#  port: 8082
+
+
+#spring:
+#  rabbitmq:
+#    host: localhost
+#    port: 5672
+#    username: guest
+#    password: guest
+
