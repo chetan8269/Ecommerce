@@ -1,2 +1,3 @@
-CREATE DATABASE productdb;
-CREATE DATABASE orderdb;
+CREATE DATABASE product;
+CREATE DATABASE "order";
+CREATE DATABASE keycloak;
